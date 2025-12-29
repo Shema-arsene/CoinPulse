@@ -1,7 +1,7 @@
 import React from "react"
 
 const page = () => {
-  return <p className="text-2xl font-bold text-indigo-500">CoinPulse</p>
+  return <main></main>
 }
 
 export default page
